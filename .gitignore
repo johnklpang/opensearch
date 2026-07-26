@@ -1,0 +1,7 @@
+# Generated local secrets / rendered manifests
+deploy/manifests/admin-secret.yaml
+*.local.yaml
+.kube/
+*.kubeconfig
+.env
+.env.*

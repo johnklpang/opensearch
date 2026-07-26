@@ -1,0 +1,115 @@
+# OpenSearch Helm values — sized for a 3-node K8s cluster (1 control-plane + 2 workers).
+# Chart: opensearch/opensearch (official)
+
+clusterName: opensearch-cluster
+nodeGroup: master
+masterService: opensearch-cluster-master
+
+# Two data-capable master nodes — one per worker when possible.
+replicas: 2
+singleNode: false
+
+roles:
+  - master
+  - ingest
+  - data
+  - remote_cluster_client
+
+image:
+  repository: opensearchproject/opensearch
+  tag: "2.19.6"
+  pullPolicy: IfNotPresent
+
+# Heap sized for constrained worker nodes that also run Kafka.
+opensearchJavaOpts: "-Xms1g -Xmx1g"
+
+resources:
+  requests:
+    cpu: "500m"
+    memory: "2Gi"
+  limits:
+    cpu: "2000m"
+    memory: "2Gi"
+
+persistence:
+  enabled: true
+  enableInitChown: true
+  accessModes:
+    - ReadWriteOnce
+  size: 20Gi
+  # Uncomment and set if your cluster has a non-default StorageClass:
+  # storageClass: "local-path"
+
+extraEnvs:
+  - name: OPENSEARCH_INITIAL_ADMIN_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        name: opensearch-admin-credentials
+        key: OPENSEARCH_INITIAL_ADMIN_PASSWORD
+  - name: DISABLE_INSTALL_DEMO_CONFIG
+    value: "false"
+
+config:
+  opensearch.yml: |
+    cluster.name: opensearch-cluster
+    network.host: 0.0.0.0
+    plugins.security.ssl.http.enabled: true
+    plugins.security.allow_default_init_securityindex: true
+    plugins.security.restapi.roles_enabled: ["all_access", "security_rest_api_access"]
+
+# Prefer spreading across the two workers; soft so scheduling still succeeds
+# if one worker is temporarily full.
+antiAffinity: soft
+antiAffinityTopologyKey: kubernetes.io/hostname
+
+# Keep OpenSearch off the control-plane.
+nodeAffinity:
+  requiredDuringSchedulingIgnoredDuringExecution:
+    nodeSelectorTerms:
+      - matchExpressions:
+          - key: node-role.kubernetes.io/control-plane
+            operator: DoesNotExist
+          - key: node-role.kubernetes.io/master
+            operator: DoesNotExist
+
+podManagementPolicy: Parallel
+protocol: https
+httpPort: 9200
+transportPort: 9300
+
+service:
+  type: ClusterIP
+
+# Required for OpenSearch mmap; uses a privileged initContainer.
+sysctlInit:
+  enabled: true
+
+sysctl:
+  enabled: false
+
+rbac:
+  create: true
+  serviceAccountName: ""
+
+securityConfig:
+  enabled: true
+
+ingress:
+  enabled: false
+
+startupProbe:
+  tcpSocket:
+    port: 9200
+  initialDelaySeconds: 30
+  periodSeconds: 10
+  timeoutSeconds: 5
+  failureThreshold: 30
+
+readinessProbe:
+  tcpSocket:
+    port: 9200
+  periodSeconds: 10
+  timeoutSeconds: 5
+  failureThreshold: 6
+
+maxUnavailable: 1
