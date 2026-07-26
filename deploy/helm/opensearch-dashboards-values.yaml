@@ -1,0 +1,65 @@
+# OpenSearch Dashboards Helm values — pairs with opensearch-values.yaml
+# Chart: opensearch/opensearch-dashboards (official)
+
+opensearchHosts: "https://opensearch-cluster-master:9200"
+
+replicaCount: 1
+
+image:
+  repository: opensearchproject/opensearch-dashboards
+  tag: "2.19.6"
+  pullPolicy: IfNotPresent
+
+resources:
+  requests:
+    cpu: "200m"
+    memory: "512Mi"
+  limits:
+    cpu: "1000m"
+    memory: "1Gi"
+
+# Keep Dashboards off the control-plane (chart key is affinity, not nodeAffinity).
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: node-role.kubernetes.io/control-plane
+              operator: DoesNotExist
+            - key: node-role.kubernetes.io/master
+              operator: DoesNotExist
+
+service:
+  # NodePort for bare-metal / lab access on the two worker nodes.
+  # Change to ClusterIP if you front Dashboards with Ingress instead.
+  type: NodePort
+  port: 5601
+  nodePort: 30561
+
+extraEnvs:
+  - name: OPENSEARCH_USERNAME
+    value: admin
+  - name: OPENSEARCH_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        name: opensearch-admin-credentials
+        key: OPENSEARCH_INITIAL_ADMIN_PASSWORD
+  - name: OPENSEARCH_SSL_VERIFICATIONMODE
+    value: none
+  - name: DISABLE_SECURITY_DASHBOARDS_PLUGIN
+    value: "false"
+
+config:
+  opensearch_dashboards.yml: |
+    server.host: "0.0.0.0"
+    opensearch.ssl.verificationMode: none
+    opensearch.requestHeadersWhitelist: ["securitytenant", "Authorization"]
+    opensearch_security.multitenancy.enabled: true
+    opensearch_security.multitenancy.tenants.preferred: ["Private", "Global"]
+    opensearch_security.readonly_mode.roles: ["kibana_read_only"]
+
+ingress:
+  enabled: false
+
+rbac:
+  create: true
