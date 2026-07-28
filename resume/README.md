@@ -1,14 +1,6 @@
 # Resume — Pang Kwong Luk (On-Prem Kubernetes Role)
 
-Tailored for the **current on-premises Kubernetes platform** job:
-
-- Install, configure, maintain Kubernetes clusters on premises  
-- Docker container deployments  
-- Kafka event-driven integration  
-- Guacamole secure remote access  
-- IaC (Terraform, Ansible, CloudFormation)  
-- Monitoring (Prometheus, Grafana, ELK)  
-- Kubernetes security (RBAC, NetworkPolicies, pod security)
+Tailored for the current on-premises Kubernetes platform job — **responsibilities + technical/soft qualifications**.
 
 ## Contact
 
@@ -22,6 +14,8 @@ Tailored for the **current on-premises Kubernetes platform** job:
 | [Pang_Kwong_Luk_Resume.md](./Pang_Kwong_Luk_Resume.md) | Editable Markdown |
 | [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text |
 
-## Notes
+## Qualifications covered
 
-Includes an explicit **role-mapping table** so each JD responsibility is tied to real experience/certs (CKA/CKS, Ansible, on-prem, hardening). Does not invent production Kafka/Guacamole/Prometheus tenure — frames transferable strength honestly.
+**Technical:** pods/Services/Deployments/StatefulSets · Docker · CNI/Ingress/service mesh · Helm/Kustomize/Terraform · monitoring/logging/alerting · K8s security  
+
+**Soft:** problem-solving · cross-team communication · fast-paced on-prem · continuous learning · attention to detail · proactive issue resolution  
