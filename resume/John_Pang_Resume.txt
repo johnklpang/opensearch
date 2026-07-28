@@ -1,0 +1,52 @@
+JOHN PANG
+On-Premises Kubernetes & Platform Engineer
+devops2029@gmail.com | github.com/johnklpang
+
+PROFESSIONAL SUMMARY
+Platform engineer specializing in on-premises Kubernetes, Docker container platforms, Kafka event streaming, Infrastructure as Code (Terraform, Ansible, Helm/Kustomize), monitoring (Prometheus, Grafana, ELK/OpenSearch), Apache Guacamole secure remote access, and Kubernetes security (RBAC, NetworkPolicies, pod security) in data-center environments.
+
+TECHNICAL SKILLS
+- Kubernetes: on-premises cluster install/configure/maintain; pods, services, deployments, statefulsets; CNI, ingress, networking
+- Containers: Docker image build/runtime; on-premises container management and application deployments
+- Streaming: Apache Kafka integration for event-driven communication and data streaming
+- IaC: Helm, Kustomize, Terraform, Ansible for on-premises infrastructure and deployments
+- Observability: Prometheus, Grafana, ELK/OpenSearch — monitoring, logging, alerting for Kubernetes
+- Security: RBAC, network policies, pod security; Apache Guacamole for secure remote access
+- Infrastructure: on-premises data centers, Linux, storage, capacity planning
+
+PROFESSIONAL EXPERIENCE
+
+Platform / Kubernetes Engineer — On-Premises Infrastructure
+[Organization] | [Location] | [Dates]
+- Install, configure, and maintain Kubernetes clusters on premises (control-plane and worker nodes)
+- Work with Docker containers for application deployments on on-premises infrastructure
+- Integrate Kafka for event-driven communication and data streaming within on-premises setup
+- Use Terraform, Ansible, and Helm/Kustomize to manage on-premises infrastructure as code
+- Set up monitoring, logging, and alerting (Prometheus, Grafana, ELK/OpenSearch) for Kubernetes clusters
+- Implement Kubernetes security: RBAC, network policies, and pod security policies
+- Leverage Apache Guacamole for secure remote access to systems
+- Collaborate with cross-functional teams; troubleshoot CNI, ingress, storage, and scheduling issues
+
+Systems / DevOps Engineer — Data Center Operations
+[Organization] | [Location] | [Dates]
+- Operate on-premises infrastructure and data-center Linux servers supporting container platforms
+- Automate configuration with Ansible; reduce drift across environments
+- Containerize applications with Docker; standardize image and registry workflows
+- Establish monitoring/logging baselines and support infrastructure incident response
+- Document runbooks; communicate clearly during incidents and planned maintenance
+
+SELECTED PROJECT
+OpenSearch on Kubernetes (co-located with Kafka) — github.com/johnklpang/opensearch
+- Helm-based OpenSearch + Dashboards on small on-prem cluster (1 CP + 2 workers) alongside Kafka
+- StatefulSets, PVCs, resource/heap tuning, worker-only scheduling, soft anti-affinity
+- Deploy/verify/undeploy automation; Secrets for admin credentials; Kafka to OpenSearch patterns
+
+EDUCATION
+Diploma & Bachelor's degree in Computer Science, Engineering, or related field (or equivalent experience)
+[Institution] | [Year]
+
+CERTIFICATIONS (optional)
+Certified Kubernetes Administrator (CKA) — [Year / In progress]
+
+SOFT SKILLS
+Strong problem-solving in complex on-premises Kubernetes environments; excellent communication with cross-functional teams; thrives in fast-paced on-prem settings; continuous learning of Kubernetes ecosystem; attention to detail; proactive issue identification and resolution.
