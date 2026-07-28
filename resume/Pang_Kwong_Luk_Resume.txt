@@ -1,0 +1,101 @@
+PANG KWONG LUK
+Senior IT Infrastructure & Cloud Engineer
+Singapore | pangkl@hotmail.com | +65 8684 4573
+
+PROFESSIONAL SUMMARY
+Seasoned infrastructure engineer with 30 years of hands-on experience (1997-2026) delivering mission-critical systems for Singapore government and enterprise environments. Deep expertise in on-premises data-center infrastructure, Linux/Windows platforms, virtualization, container platforms (Kubernetes, Docker), and automation (Ansible), with a strong focus on security hardening, stability, and scalability. Certified CKA and CKS. Proven from end-to-end project delivery through operations handover across multi-vendor server, storage, network, and backup stacks.
+
+CORE EXPERTISE
+On-premises Infrastructure | Kubernetes | Docker | Ansible Automation | VMware vSphere | AWS | Microsoft Azure | OS Hardening & Patching | Backup & Disaster Recovery | Networking | Firewalls | Data Center Operations
+
+TECHNICAL STACK
+Containers: Kubernetes, Docker
+Automation & Cloud: Ansible, AWS, Microsoft Azure
+Virtualization: VMware vSphere, MS Hyper-V Clustering
+OS: Red Hat Linux 6-9; Windows NT/2000/2003/2016/2019
+Backup & Storage: Veritas, Symantec Backup Exec; HP 3PAR, IBM mid-range, Hitachi; iSCSI & FC; Brocade SAN
+Network & Security: Cisco ASA, FortiGate; OS hardening; vulnerability remediation; monthly patching
+Compute: HPE, IBM, Cisco blade servers; racking, cabling, data-center operations
+
+CERTIFICATIONS
+CKA (Certified Kubernetes Administrator)
+CKS (Certified Kubernetes Security Specialist)
+RHCSA | RHCE | MCSE | AWS
+
+PROFESSIONAL EXPERIENCE
+
+THALES SINGAPORE — Linux Engineer
+Singapore | Government & enterprise infrastructure
+- Delivered large-scale infrastructure projects for Singapore government agencies in secure, high-availability environments
+- Designed and supported platforms across Linux, Windows, VMware, and cloud, aligned to government security standards
+- Led system hardening, OS patching, and vulnerability remediation across production estates
+- Managed VMware environments (deployment, upgrades, security hardening)
+- Automated operations using Ansible
+- Implemented enterprise backup and disaster recovery solutions
+- Supported data-center operations (servers, storage, networking)
+
+ST ENGINEERING — Linux Engineer
+Singapore | Government agency projects
+- Delivered large-scale on-premises infrastructure for Singapore government agencies
+- Designed and operated secure HA environments across Windows, Linux, VMware, and cloud platforms
+- Drove hardening, patching, and compliance aligned with government standards
+- Managed VMware lifecycle (deploy, upgrade, harden); automated operations with Ansible
+- Implemented enterprise backup/DR and supported data-center servers, storage, and networking
+
+NCS — Senior System Engineer
+End customers: MOH, HAS, HBP
+- Senior engineer for healthcare and related government estates; owned platform reliability
+- Operated VMware vSphere, Veritas backup, Windows and Linux servers
+- Led OS hardening, vulnerability fixes, and monthly OS patching cycles
+
+HCL — System Engineer
+End customer: Town Council
+- Designed and executed legacy-to-cloud migration; coordinated with external parties for WAN setup
+- Performed OS hardening and produced operational documentation
+- Migrated Active Directory from legacy to new infrastructure
+- Skills: Windows, Linux, networking
+
+NEC — System Engineer
+End customers: Town Councils, OnePA, NCSS, DSTA, SAFRA, BigBOX, NTFGH, MediaCorp, Singtel, IDA (GovTech)
+- End-to-end project deployment and implementation for Singapore government and enterprise customers
+- Delivered Windows/Linux platforms, storage, backup, networking, and HPE/IBM blade servers
+- Applied OS hardening and full documentation; handed over completed systems to operations teams
+
+HPE — Wintel Engineer
+Project: SOE | Location: Keppel Digihub, Serangoon
+- Delivered Standard Operating Environment (SOE) project work in a large-scale data-center facility
+
+CHASSASIA — Project Deployment Engineer
+End-to-end design, implementation, support, and maintenance
+- Owned full project lifecycle from design through support and maintenance
+- MS Exchange server setup and migration; domain rename; AD server migration
+- Email gateway and email archival implementation
+- Symantec Endpoint Protection Manager; Symantec Backup Exec
+- Server mounting, racking, cable management
+- HP 3PAR, IBM mid-range, Hitachi storage; iSCSI and Fibre Channel; Brocade SAN switch configuration
+- Cisco ASA and FortiGate firewalls
+- VMware vSphere clustering; MS Hyper-V clustering; HPE/Cisco blade servers
+- Red Hat Linux server support; troubleshooting for systems and infrastructure issues
+
+EARLIER CAREER (Malaysia, before Singapore)
+
+MCSB Johor Bahru — System Engineer
+- Enterprise user support for customers in Johor Bahru
+- Skills: Windows NT, MS Exchange Server, HP/IBM servers, networking
+
+CSA Malaysia — Sun Solaris Engineer
+- Sun Solaris hardware and OS support for Shell Sarawak in Miri
+
+Portrade Malaysia — Software Developer
+- Visual Basic development for Sabah Port Authority
+
+Comserv Sarawak — System Engineer
+- End-user support to Sarawak government agencies in Kuching
+- Skills: Windows NT, Windows XP/2000, network devices
+
+VALUE PROPOSITION
+- 30 years of hands-on IT experience
+- Strong in on-premises infrastructure and legacy-to-cloud transformation
+- Government project expertise across Singapore agencies
+- Kubernetes-certified (CKA + CKS) with Docker and Ansible automation
+- Security and automation focus: hardening, patching, compliance

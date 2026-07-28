@@ -1,27 +1,23 @@
-# Resume — On-Premises Kubernetes Platform Engineer
+# Resume — Pang Kwong Luk
 
-Tailored application materials for an **on-premises Kubernetes / platform engineer** role covering:
+Senior IT Infrastructure & Cloud Engineer resume, tailored for **on-premises Kubernetes / platform** roles.
 
-- Kubernetes cluster install, configure, maintain (on-prem)
-- Docker containerization
-- Kafka event streaming
-- Apache Guacamole secure remote access
-- IaC (Terraform, Ansible, Helm/Kustomize)
-- Monitoring (Prometheus, Grafana, ELK/OpenSearch)
-- Security (RBAC, NetworkPolicies, pod security)
-- Data-center / on-premises experience
+## Contact
+
+**Pang Kwong Luk** · Singapore · pangkl@hotmail.com · +65 8684 4573
 
 ## Files
 
 | File | Use |
 |------|-----|
-| [John_Pang_Resume.html](./John_Pang_Resume.html) | Open in a browser → **Print / Save as PDF** |
-| [John_Pang_Resume.md](./John_Pang_Resume.md) | Editable Markdown |
-| [John_Pang_Resume.txt](./John_Pang_Resume.txt) | ATS / plain-text paste into portals |
+| [Pang_Kwong_Luk_Resume.html](./Pang_Kwong_Luk_Resume.html) | Open in browser → **Print / Save as PDF** |
+| [Pang_Kwong_Luk_Resume.md](./Pang_Kwong_Luk_Resume.md) | Editable Markdown |
+| [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text for job portals |
 
-## Before you apply
+## Highlights for this role
 
-1. Replace all `[Organization]`, `[Dates]`, `[Institution]`, and certification placeholders with your real history.
-2. Confirm contact details (email is set to `devops2029@gmail.com`; add phone/location if desired).
-3. Add or remove the CKA line based on whether you hold (or are pursuing) the cert.
-4. Export PDF from the HTML file for email / LinkedIn uploads; use the `.txt` for ATS forms.
+- **CKA + CKS** certifications
+- Kubernetes, Docker, Ansible
+- Decades of on-premises / data-center delivery for Singapore government agencies
+- Security hardening, patching, vulnerability management
+- End-to-end project delivery through operations handover
