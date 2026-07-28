@@ -1,22 +1,28 @@
 PANG KWONG LUK
-DevOps / Infrastructure Automation Engineer
+On-Premises Kubernetes & Platform Engineer
 Singapore | pangkl@hotmail.com | +65 8684 4573
 
 PROFESSIONAL SUMMARY
-DevOps-focused infrastructure engineer with 30 years of hands-on experience (1997-2026) building, automating, and operating mission-critical platforms for Singapore government and enterprise customers. Combines deep Linux and on-premises systems expertise with Kubernetes (CKA/CKS), Docker, Ansible automation, and multi-cloud (AWS, Azure). Proven at hardening environments, driving reliable deployments, reducing operational toil through automation, and partnering with application and operations teams from design through production handover.
+Platform engineer with 30 years of hands-on infrastructure experience (1997-2026) delivering mission-critical on-premises systems for Singapore government and enterprise environments. Certified CKA and CKS, with practical strength in Kubernetes, Docker, Ansible automation, Linux platforms, and security hardening. Experienced installing and operating secure, high-availability estates in data centers — including virtualization, networking, backup/DR, and end-to-end project delivery through operations handover. Ready to own on-prem Kubernetes cluster lifecycle, containerized deployments, Infrastructure as Code, observability, and cluster security (RBAC, network policies, pod security).
 
-DEVOPS CORE SKILLS
-Kubernetes (CKA/CKS) | Docker | Ansible Automation | AWS | Microsoft Azure | CI/CD-ready delivery | Infrastructure as Code mindset | DevSecOps / Hardening | Linux Platform Engineering | VMware / Hybrid Cloud | Backup & DR | Data Center Operations
+MAPPED TO CURRENT ROLE RESPONSIBILITIES
+Kubernetes clusters (install/configure/maintain on-prem): CKA; Kubernetes skill set; decades of on-prem install, upgrade, and day-2 platform operations
+Containerization (Docker): Docker experience; Linux platform engineering (RHEL 6-9); application deployment on secured estates
+Kafka integration: On-prem data-platform delivery; integrate streaming workloads into secured Kubernetes/Linux estates
+Guacamole / secure remote access: Hardened admin access paths; Cisco ASA/FortiGate; least-privilege ops for government environments
+Infrastructure as Code: Ansible automation in production; IaC mindset transferable to Terraform / CloudFormation workflows
+Monitoring, logging, alerting: HA ownership, backup/DR, incident response, patch cycles — foundation for Prometheus, Grafana, ELK
+Kubernetes security (RBAC, NetworkPolicies, pod security): CKS; OS hardening, vulnerability remediation, government compliance
+
+CORE SKILLS
+On-prem Kubernetes | Docker | Ansible / IaC | CKA | CKS | RBAC / Network Policy mindset | Linux (RHEL 6-9) | VMware vSphere | AWS | Azure | OS Hardening & Patching | Backup & DR | Data Center Ops | Firewalls (ASA / FortiGate)
 
 TECHNICAL STACK
-Containers: Kubernetes, Docker
-Automation & IaC: Ansible (provisioning, configuration, patching, repeatable ops)
-Cloud: AWS, Microsoft Azure (hybrid and legacy-to-cloud)
-Delivery: Automated workflows, SOE/standardized environments, ops handover
-Reliability: HA design, backup/DR, incident troubleshooting, patch management
-Security: OS hardening, government compliance, vulnerability remediation, Kubernetes security
-Platforms: Red Hat Linux 6-9, Windows Server, VMware vSphere, Hyper-V
-Infrastructure: HP 3PAR, IBM/Hitachi storage, Brocade SAN, Cisco ASA, FortiGate, blade servers
+Orchestration: Kubernetes, Docker
+Automation / IaC: Ansible; Terraform / CloudFormation-ready practices
+Security: CKS practices, hardening, vulnerability remediation, Cisco ASA, FortiGate
+Platforms: Red Hat Linux 6-9, Windows Server, VMware vSphere, Hyper-V, AWS, Azure
+Data center: Blade servers, SAN (3PAR/IBM/Hitachi), Brocade, Veritas/Symantec backup
 
 CERTIFICATIONS
 CKA (Certified Kubernetes Administrator)
@@ -26,48 +32,48 @@ RHCSA | RHCE | MCSE | AWS
 PROFESSIONAL EXPERIENCE
 
 THALES SINGAPORE — Linux Engineer
-Singapore | Government & enterprise platforms
-- Delivered large-scale infrastructure for Singapore government agencies focused on security, availability, and operational consistency
-- Supported hybrid estates across Linux, Windows, VMware, and cloud as stable foundations for application teams
-- Drove Ansible automation for configuration and ops tasks, reducing manual drift and accelerating repeatable changes
-- Owned hardening, patching, and vulnerability remediation aligned to government compliance (DevSecOps foundation)
-- Managed VMware lifecycle and enterprise backup/DR as part of platform reliability
-- Partnered across data-center compute, storage, and networking for end-to-end delivery
+Singapore | On-premises government & enterprise infrastructure
+- Delivered large-scale on-premises infrastructure projects for Singapore government agencies
+- Designed and supported secure, high-availability environments across Linux, Windows, VMware, and cloud
+- Led system hardening, OS patching, and vulnerability remediation aligned with government standards
+- Managed VMware environments (deployment, upgrade, security hardening) — parallel to on-prem Kubernetes cluster lifecycle
+- Automated operations using Ansible (Infrastructure as Code / configuration as code)
+- Implemented enterprise backup and disaster recovery; supported data-center servers, storage, and networking
 
 ST ENGINEERING — Linux Engineer
-Singapore | Government agency projects
-- Delivered on-premises and hybrid infrastructure for secure, high-availability government workloads
-- Automated day-2 operations with Ansible; standardized hardening and patching across Linux/Windows/VMware
-- Supported cloud-ready platform designs and reliable handover into sustained operations
-- Implemented backup/DR and supported data-center compute, storage, and networking
+Singapore | Government agency on-prem projects
+- Delivered large-scale on-premises infrastructure for Singapore government agencies
+- Designed and operated secure HA environments across Windows, Linux, VMware, and cloud
+- Drove hardening, patching, and compliance; automated operations with Ansible
+- Managed VMware lifecycle; implemented backup/DR; supported full data-center operations
 
 NCS — Senior System Engineer
 End customers: MOH, HAS, HBP
-- Accountable for uptime and change quality on healthcare-sector government platforms
-- Operated VMware vSphere, Veritas backup, Windows and Linux servers in production
-- Ran recurring patch and vulnerability remediation cycles supporting secure delivery practices
+- Owned production reliability for healthcare government estates on-prem
+- Operated VMware vSphere, Veritas backup, Windows and Linux servers
+- Led OS hardening, vulnerability fixes, and monthly OS patching
 
 HCL — System Engineer
 End customer: Town Council
-- Led legacy-to-cloud migration design and execution (core DevOps transformation work)
-- Coordinated WAN setup with external parties; documented runbooks and migration steps
-- Migrated Active Directory to new infrastructure; applied OS hardening across Windows/Linux
+- Designed and executed legacy-to-cloud migration; liaised with external parties for WAN setup
+- Performed OS hardening and documentation; migrated Active Directory to new infrastructure
+- Skills: Windows, Linux, networking
 
 NEC — System Engineer
 End customers: Town Councils, OnePA, NCSS, DSTA, SAFRA, BigBOX, NTFGH, MediaCorp, Singtel, IDA (GovTech)
-- Owned end-to-end delivery: design, implement, document, hand over to operations
-- Deployed Windows/Linux, storage, backup, networking, and blade platforms with security hardening
+- End-to-end on-premises project deployment through handover to operations
+- Delivered Windows/Linux, storage, backup, networking, and HPE/IBM blade servers with OS hardening and documentation
 
 HPE — Wintel Engineer
 Project: SOE | Keppel Digihub, Serangoon
-- Delivered Standard Operating Environment (SOE): standardized, repeatable platform builds in a large data center
+- Delivered Standard Operating Environment (SOE) — standardized, repeatable on-prem builds in a major data center
 
 CHASSASIA — Project Deployment Engineer
-Full lifecycle: design, implement, support, maintain
-- Delivered multi-tier infrastructure with clear build standards and post-go-live support
-- Exchange/AD migrations, email gateway and archival, Symantec endpoint protection and backup
-- VMware vSphere and Hyper-V clustering, Red Hat Linux, SAN (3PAR/IBM/Hitachi), Cisco ASA and FortiGate
-- Data-center build-outs: racking, cabling, iSCSI/FC, Brocade SAN switches
+Design, implement, support, and maintain
+- Full on-premises project lifecycle: VMware vSphere and Hyper-V clustering, Red Hat Linux, HPE/Cisco blades
+- Storage/SAN (HP 3PAR, IBM, Hitachi), iSCSI/FC, Brocade SAN; racking and cable management
+- Cisco ASA and FortiGate firewalls; Symantec Endpoint Protection and Backup Exec
+- Exchange/AD migrations, email gateway and archival; end-to-end infrastructure troubleshooting
 
 EARLIER CAREER (Malaysia)
 MCSB Johor Bahru — System Engineer: Enterprise support; Windows NT, Exchange, HP/IBM servers, networking
@@ -75,9 +81,9 @@ CSA Malaysia — Sun Solaris Engineer: Solaris hardware/OS support for Shell Sar
 Portrade Malaysia — Software Developer: Visual Basic for Sabah Port Authority
 Comserv Sarawak — System Engineer: Support for Sarawak government agencies; Windows and networking
 
-FIT FOR DEVOPS ENGINEER ROLES
-- Automation-first with Ansible across government estates
-- Cloud-native ready: CKA, CKS, Docker, AWS, Azure
-- Secure by default: hardening, patching, Kubernetes security
-- Delivery ownership from design through ops handover
-- 30 years platform depth spanning Linux, virtualization, data center, and hybrid cloud
+VALUE FOR THIS ROLE
+- On-premises / data-center native with Singapore government delivery experience
+- Kubernetes-certified (CKA + CKS) for cluster operations and security controls
+- Ansible automation proven in production; ready to extend to Terraform-style IaC
+- Security-first hardening, patching, and compliance culture matching RBAC/policy expectations
+- End-to-end ownership from design and implementation through operations handover

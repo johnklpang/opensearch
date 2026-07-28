@@ -1,6 +1,14 @@
-# Resume — Pang Kwong Luk (DevOps Engineer)
+# Resume — Pang Kwong Luk (On-Prem Kubernetes Role)
 
-DevOps / Infrastructure Automation Engineer resume for Singapore roles.
+Tailored for the **current on-premises Kubernetes platform** job:
+
+- Install, configure, maintain Kubernetes clusters on premises  
+- Docker container deployments  
+- Kafka event-driven integration  
+- Guacamole secure remote access  
+- IaC (Terraform, Ansible, CloudFormation)  
+- Monitoring (Prometheus, Grafana, ELK)  
+- Kubernetes security (RBAC, NetworkPolicies, pod security)
 
 ## Contact
 
@@ -10,15 +18,10 @@ DevOps / Infrastructure Automation Engineer resume for Singapore roles.
 
 | File | Use |
 |------|-----|
-| [Pang_Kwong_Luk_Resume.html](./Pang_Kwong_Luk_Resume.html) | Open in browser → **Print / Save as PDF** |
+| [Pang_Kwong_Luk_Resume.html](./Pang_Kwong_Luk_Resume.html) | Browser → **Print / Save as PDF** |
 | [Pang_Kwong_Luk_Resume.md](./Pang_Kwong_Luk_Resume.md) | Editable Markdown |
-| [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text for job portals |
+| [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text |
 
-## Positioning
+## Notes
 
-Reframed for **DevOps Engineer** hiring managers:
-
-- Title: DevOps / Infrastructure Automation Engineer  
-- Lead skills: Kubernetes (CKA/CKS), Docker, Ansible, AWS, Azure, DevSecOps  
-- Experience bullets emphasize automation, delivery ownership, cloud migration, SOE, and secure ops  
-- Honest framing — no invented CI tools; Ansible + standardized delivery + K8s/cloud certifications front and center  
+Includes an explicit **role-mapping table** so each JD responsibility is tied to real experience/certs (CKA/CKS, Ansible, on-prem, hardening). Does not invent production Kafka/Guacamole/Prometheus tenure — frames transferable strength honestly.

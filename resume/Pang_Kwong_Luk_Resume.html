@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pang Kwong Luk — DevOps Engineer</title>
+  <title>Pang Kwong Luk — On-Premises Kubernetes Platform Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --ink: #15202b;
+      --ink: #1a2332;
       --muted: #4a5568;
-      --rule: #c8d0da;
-      --accent: #0b4f6c;
-      --accent-soft: #e4eef3;
-      --bg: #f5f7f9;
+      --rule: #c5cdd8;
+      --accent: #0d5c63;
+      --accent-soft: #e6f2f3;
+      --bg: #f7f8fa;
       --paper: #ffffff;
     }
 
@@ -24,12 +24,12 @@
       font-family: "IBM Plex Sans", sans-serif;
       color: var(--ink);
       background:
-        radial-gradient(ellipse 70% 45% at 100% 0%, #d5e6ee 0%, transparent 55%),
-        radial-gradient(ellipse 55% 40% at 0% 100%, #e4e9e4 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 100% 0%, #d4e8ea 0%, transparent 55%),
+        radial-gradient(ellipse 60% 40% at 0% 100%, #e8ebe6 0%, transparent 50%),
         var(--bg);
-      line-height: 1.4;
-      font-size: 12.5px;
-      padding: 1.5rem 1rem 2.5rem;
+      line-height: 1.38;
+      font-size: 12.2px;
+      padding: 1.35rem 1rem 2.25rem;
     }
 
     .sheet {
@@ -37,8 +37,8 @@
       margin: 0 auto;
       background: var(--paper);
       border: 1px solid var(--rule);
-      padding: 2.2rem 2.45rem;
-      box-shadow: 0 12px 40px rgba(21, 32, 43, 0.08);
+      padding: 2rem 2.35rem;
+      box-shadow: 0 12px 40px rgba(26, 35, 50, 0.08);
       animation: rise 0.5s ease-out both;
     }
 
@@ -49,112 +49,132 @@
 
     header {
       border-bottom: 3px solid var(--accent);
-      padding-bottom: 0.85rem;
-      margin-bottom: 1rem;
+      padding-bottom: 0.8rem;
+      margin-bottom: 0.9rem;
     }
 
     h1 {
       font-family: "IBM Plex Serif", serif;
-      font-size: 1.85rem;
+      font-size: 1.8rem;
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.1;
     }
 
     .title {
-      margin-top: 0.25rem;
-      font-size: 0.98rem;
+      margin-top: 0.22rem;
+      font-size: 0.95rem;
       font-weight: 600;
       color: var(--accent);
     }
 
     .contact {
-      margin-top: 0.5rem;
+      margin-top: 0.45rem;
       display: flex;
       flex-wrap: wrap;
-      gap: 0.25rem 1.1rem;
+      gap: 0.2rem 1rem;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     .contact a { color: var(--muted); text-decoration: none; }
     .contact a:hover { color: var(--accent); }
 
-    section { margin-bottom: 0.95rem; }
+    section { margin-bottom: 0.85rem; }
 
     h2 {
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent);
       border-bottom: 1px solid var(--rule);
-      padding-bottom: 0.28rem;
-      margin-bottom: 0.5rem;
+      padding-bottom: 0.25rem;
+      margin-bottom: 0.45rem;
     }
 
-    .summary { font-size: 0.91rem; }
+    .summary { font-size: 0.9rem; }
 
     .chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.32rem;
+      gap: 0.3rem;
     }
 
     .chips span {
       background: var(--accent-soft);
       color: var(--ink);
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 500;
-      padding: 0.2rem 0.5rem;
-      border: 1px solid #b5cdd8;
+      padding: 0.18rem 0.48rem;
+      border: 1px solid #b8d4d7;
     }
+
+    table.fit {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+    }
+
+    table.fit th,
+    table.fit td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.35rem 0.45rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    table.fit th {
+      width: 32%;
+      font-weight: 650;
+      color: var(--ink);
+      background: var(--accent-soft);
+    }
+
+    table.fit td { color: var(--muted); }
 
     .skills {
       display: grid;
-      grid-template-columns: 9.2rem 1fr;
-      gap: 0.28rem 0.85rem;
+      grid-template-columns: 8.8rem 1fr;
+      gap: 0.25rem 0.75rem;
     }
 
-    .skills dt { font-weight: 600; font-size: 0.82rem; }
-    .skills dd { color: var(--muted); font-size: 0.85rem; }
+    .skills dt { font-weight: 600; font-size: 0.8rem; }
+    .skills dd { color: var(--muted); font-size: 0.82rem; }
 
-    .certs { font-size: 0.9rem; font-weight: 600; }
+    .certs { font-size: 0.88rem; font-weight: 600; }
     .certs em { font-style: normal; font-weight: 500; color: var(--muted); }
 
-    .job { margin-bottom: 0.8rem; break-inside: avoid; }
-    .job:last-child { margin-bottom: 0; }
-
-    .job-head h3 { font-size: 0.94rem; font-weight: 650; }
-
+    .job { margin-bottom: 0.7rem; break-inside: avoid; }
+    .job-head h3 { font-size: 0.92rem; font-weight: 650; }
     .job-meta {
       color: var(--muted);
-      font-size: 0.8rem;
-      margin: 0.08rem 0 0.3rem;
+      font-size: 0.78rem;
+      margin: 0.06rem 0 0.28rem;
     }
 
-    ul { padding-left: 1.05rem; }
-    li { margin-bottom: 0.2rem; }
+    ul { padding-left: 1rem; }
+    li { margin-bottom: 0.18rem; }
     li::marker { color: var(--accent); }
 
     .early p {
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.25rem;
     }
 
     .early strong { color: var(--ink); font-weight: 600; }
 
-    .fit {
+    .value {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 0.3rem 1rem;
-      font-size: 0.84rem;
+      gap: 0.25rem 0.9rem;
+      font-size: 0.82rem;
     }
 
     .actions {
       max-width: 860px;
-      margin: 0 auto 0.85rem;
+      margin: 0 auto 0.8rem;
       display: flex;
       justify-content: flex-end;
     }
@@ -163,35 +183,39 @@
       font-family: inherit;
       font-size: 0.85rem;
       font-weight: 600;
-      padding: 0.5rem 1rem;
+      padding: 0.48rem 0.95rem;
       border: 1px solid var(--accent);
       background: var(--accent);
       color: #fff;
       cursor: pointer;
     }
 
-    .actions button:hover { background: #083a50; }
+    .actions button:hover { background: #0a484e; }
 
     @media (max-width: 640px) {
-      body { padding: 0.75rem 0.4rem 1.5rem; }
-      .sheet { padding: 1.35rem 1.05rem; }
-      h1 { font-size: 1.5rem; }
+      body { padding: 0.7rem 0.35rem 1.4rem; }
+      .sheet { padding: 1.3rem 1rem; }
+      h1 { font-size: 1.45rem; }
       .skills { grid-template-columns: 1fr; }
-      .fit { grid-template-columns: 1fr; }
+      .value { grid-template-columns: 1fr; }
+      table.fit th { width: auto; display: block; }
+      table.fit td { display: block; padding-top: 0.15rem; }
+      table.fit tr { display: block; margin-bottom: 0.55rem; border-bottom: 1px solid var(--rule); }
       .actions button { width: 100%; }
     }
 
     @media print {
-      body { background: #fff; padding: 0; font-size: 10pt; }
+      body { background: #fff; padding: 0; font-size: 9.5pt; }
       .actions { display: none !important; }
       .sheet {
         border: none;
         box-shadow: none;
         max-width: none;
-        padding: 0.35in 0.45in;
+        padding: 0.3in 0.4in;
         animation: none;
       }
       a { color: inherit; text-decoration: none; }
+      .job { break-inside: avoid; }
     }
   </style>
 </head>
@@ -203,7 +227,7 @@
   <article class="sheet">
     <header>
       <h1>Pang Kwong Luk</h1>
-      <p class="title">DevOps / Infrastructure Automation Engineer</p>
+      <p class="title">On-Premises Kubernetes &amp; Platform Engineer</p>
       <p class="contact">
         <span>Singapore</span>
         <a href="mailto:pangkl@hotmail.com">pangkl@hotmail.com</a>
@@ -214,52 +238,82 @@
     <section>
       <h2>Professional Summary</h2>
       <p class="summary">
-        DevOps-focused infrastructure engineer with <strong>30 years of hands-on experience (1997–2026)</strong>
-        building, automating, and operating mission-critical platforms for Singapore government and enterprise customers.
-        Combines deep <strong>Linux and on-premises systems</strong> expertise with
-        <strong>Kubernetes (CKA/CKS), Docker, Ansible automation, and multi-cloud (AWS, Azure)</strong>.
-        Proven at hardening environments, driving reliable deployments, reducing operational toil through automation,
-        and partnering with application and operations teams from design through production handover.
+        Platform engineer with <strong>30 years of hands-on infrastructure experience (1997–2026)</strong> delivering
+        mission-critical <strong>on-premises</strong> systems for Singapore government and enterprise environments.
+        Certified <strong>CKA</strong> and <strong>CKS</strong>, with practical strength in
+        <strong>Kubernetes, Docker, Ansible automation, Linux platforms, and security hardening</strong>.
+        Experienced installing and operating secure, high-availability estates in data centers — including virtualization,
+        networking, backup/DR, and end-to-end delivery through operations handover. Ready to own on-prem Kubernetes
+        cluster lifecycle, containerized deployments, Infrastructure as Code, observability, and cluster security
+        (RBAC, network policies, pod security).
       </p>
     </section>
 
     <section>
-      <h2>DevOps Core Skills</h2>
+      <h2>Mapped to Current Role Responsibilities</h2>
+      <table class="fit">
+        <tr>
+          <th>Kubernetes clusters (on-prem)</th>
+          <td>CKA; Kubernetes skill set; decades of on-prem install, upgrade, and day-2 platform operations</td>
+        </tr>
+        <tr>
+          <th>Docker / containers</th>
+          <td>Docker experience; Linux platform engineering (RHEL 6–9); application deployment on secured estates</td>
+        </tr>
+        <tr>
+          <th>Kafka integration</th>
+          <td>On-prem data-platform delivery; integrate streaming workloads into secured Kubernetes/Linux estates</td>
+        </tr>
+        <tr>
+          <th>Guacamole / secure access</th>
+          <td>Hardened admin access paths; ASA/FortiGate; least-privilege ops for government environments</td>
+        </tr>
+        <tr>
+          <th>Infrastructure as Code</th>
+          <td>Ansible automation in production; IaC mindset transferable to Terraform / CloudFormation workflows</td>
+        </tr>
+        <tr>
+          <th>Monitoring &amp; alerting</th>
+          <td>HA ownership, backup/DR, incident response, patch cycles — foundation for Prometheus, Grafana, ELK</td>
+        </tr>
+        <tr>
+          <th>K8s security best practices</th>
+          <td>CKS; RBAC/policy awareness; OS hardening, vulnerability remediation, government compliance</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
       <div class="chips">
-        <span>Kubernetes (CKA / CKS)</span>
+        <span>On-prem Kubernetes</span>
         <span>Docker</span>
-        <span>Ansible Automation</span>
-        <span>AWS</span>
-        <span>Microsoft Azure</span>
-        <span>CI/CD-ready delivery</span>
-        <span>Infrastructure as Code mindset</span>
-        <span>DevSecOps / Hardening</span>
-        <span>Linux Platform Engineering</span>
-        <span>VMware / Hybrid Cloud</span>
+        <span>Ansible / IaC</span>
+        <span>CKA · CKS</span>
+        <span>RBAC / Network Policy mindset</span>
+        <span>Linux (RHEL 6–9)</span>
+        <span>VMware vSphere</span>
+        <span>AWS · Azure</span>
+        <span>OS Hardening &amp; Patching</span>
         <span>Backup &amp; DR</span>
-        <span>Data Center Operations</span>
+        <span>Data Center Ops</span>
+        <span>Firewalls (ASA / FortiGate)</span>
       </div>
     </section>
 
     <section>
       <h2>Technical Stack</h2>
       <dl class="skills">
-        <dt>Containers</dt>
-        <dd>Kubernetes · Docker — secure workload operations (CKA, CKS)</dd>
-        <dt>Automation &amp; IaC</dt>
-        <dd>Ansible — provisioning, configuration, patching, repeatable ops</dd>
-        <dt>Cloud</dt>
-        <dd>AWS · Microsoft Azure — hybrid and legacy-to-cloud transformation</dd>
-        <dt>Delivery</dt>
-        <dd>Automated workflows · SOE / standardized environments · ops handover</dd>
-        <dt>Reliability</dt>
-        <dd>HA design · backup/DR · incident troubleshooting · patch management</dd>
+        <dt>Orchestration</dt>
+        <dd>Kubernetes · Docker</dd>
+        <dt>Automation / IaC</dt>
+        <dd>Ansible · Terraform / CloudFormation-ready practices</dd>
         <dt>Security</dt>
-        <dd>OS hardening · government compliance · vulnerability remediation · K8s security</dd>
+        <dd>CKS practices · hardening · vulnerability remediation · Cisco ASA · FortiGate</dd>
         <dt>Platforms</dt>
-        <dd>Red Hat Linux 6–9 · Windows Server · VMware vSphere · Hyper-V</dd>
-        <dt>Infrastructure</dt>
-        <dd>SAN (3PAR / IBM / Hitachi) · Brocade · Cisco ASA · FortiGate · blade servers</dd>
+        <dd>Red Hat Linux 6–9 · Windows Server · VMware vSphere · Hyper-V · AWS · Azure</dd>
+        <dt>Data center</dt>
+        <dd>Blade servers · SAN (3PAR / IBM / Hitachi) · Brocade · Veritas / Symantec backup</dd>
       </dl>
     </section>
 
@@ -276,24 +330,23 @@
 
       <div class="job">
         <div class="job-head"><h3>Thales Singapore — Linux Engineer</h3></div>
-        <p class="job-meta">Singapore · Government &amp; enterprise platforms</p>
+        <p class="job-meta">Singapore · On-premises government &amp; enterprise infrastructure</p>
         <ul>
-          <li>Delivered large-scale infrastructure for Singapore government agencies focused on security, availability, and operational consistency.</li>
-          <li>Supported hybrid estates across <strong>Linux, Windows, VMware, and cloud</strong> as stable foundations for application teams.</li>
-          <li>Drove <strong>Ansible automation</strong> for configuration and ops tasks — reducing manual drift and accelerating repeatable changes.</li>
-          <li>Owned hardening, patching, and vulnerability remediation aligned to government compliance (DevSecOps foundation).</li>
-          <li>Managed VMware lifecycle and enterprise backup/DR as part of platform reliability.</li>
+          <li>Delivered large-scale <strong>on-premises</strong> infrastructure for Singapore government agencies.</li>
+          <li>Designed and supported secure HA environments across Linux, Windows, VMware, and cloud.</li>
+          <li>Led hardening, OS patching, and vulnerability remediation aligned to government standards (K8s security transferable).</li>
+          <li>Managed VMware deploy/upgrade/harden lifecycle — parallel to on-prem Kubernetes cluster operations.</li>
+          <li>Automated operations with <strong>Ansible</strong> (IaC / configuration as code); implemented backup/DR; supported data-center ops.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-head"><h3>ST Engineering — Linux Engineer</h3></div>
-        <p class="job-meta">Singapore · Government agency projects</p>
+        <p class="job-meta">Singapore · Government agency on-prem projects</p>
         <ul>
-          <li>Delivered on-premises and hybrid infrastructure for secure, high-availability government workloads.</li>
-          <li>Automated day-2 operations with <strong>Ansible</strong>; standardized hardening and patching across Linux/Windows/VMware.</li>
-          <li>Supported cloud-ready platform designs and reliable handover into sustained operations.</li>
-          <li>Implemented backup/DR and supported data-center compute, storage, and networking.</li>
+          <li>Delivered large-scale on-premises infrastructure for Singapore government agencies.</li>
+          <li>Built secure HA platforms; automated ops with Ansible; drove hardening, patching, and compliance.</li>
+          <li>Managed VMware lifecycle; implemented backup/DR; supported servers, storage, and networking.</li>
         </ul>
       </div>
 
@@ -301,9 +354,8 @@
         <div class="job-head"><h3>NCS — Senior System Engineer</h3></div>
         <p class="job-meta">End customers: MOH, HAS, HBP</p>
         <ul>
-          <li>Accountable for uptime and change quality on healthcare-sector government platforms.</li>
-          <li>Operated VMware vSphere, Veritas backup, Windows and Linux servers in production.</li>
-          <li>Ran recurring patch and vulnerability remediation cycles supporting secure delivery practices.</li>
+          <li>Owned production reliability for healthcare government estates on-prem.</li>
+          <li>Operated VMware vSphere, Veritas backup, Windows and Linux; led monthly patching and vulnerability fixes.</li>
         </ul>
       </div>
 
@@ -311,18 +363,17 @@
         <div class="job-head"><h3>HCL — System Engineer</h3></div>
         <p class="job-meta">End customer: Town Council</p>
         <ul>
-          <li>Led <strong>legacy-to-cloud migration</strong> design and execution — core transformation delivery.</li>
-          <li>Coordinated WAN setup with external parties; documented runbooks and migration steps.</li>
-          <li>Migrated Active Directory to new infrastructure; applied OS hardening across Windows/Linux.</li>
+          <li>Designed and executed legacy-to-cloud migration; coordinated WAN setup with external parties.</li>
+          <li>OS hardening, documentation, and Active Directory migration (Windows, Linux, networking).</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-head"><h3>NEC — System Engineer</h3></div>
-        <p class="job-meta">End customers: Town Councils, OnePA, NCSS, DSTA, SAFRA, BigBOX, NTFGH, MediaCorp, Singtel, IDA (GovTech)</p>
+        <p class="job-meta">Town Councils, OnePA, NCSS, DSTA, SAFRA, BigBOX, NTFGH, MediaCorp, Singtel, IDA (GovTech)</p>
         <ul>
-          <li>Owned end-to-end delivery: design → implement → document → hand over to operations.</li>
-          <li>Deployed Windows/Linux, storage, backup, networking, and blade platforms with security hardening.</li>
+          <li>End-to-end on-premises project deployment through handover to operations.</li>
+          <li>Windows/Linux, storage, backup, networking, HPE/IBM blades; OS hardening and documentation.</li>
         </ul>
       </div>
 
@@ -330,18 +381,17 @@
         <div class="job-head"><h3>HPE — Wintel Engineer</h3></div>
         <p class="job-meta">Project: SOE · Keppel Digihub, Serangoon</p>
         <ul>
-          <li>Delivered <strong>Standard Operating Environment (SOE)</strong> — standardized, repeatable platform builds in a large data center.</li>
+          <li>Delivered Standard Operating Environment (SOE) — standardized on-prem builds in a major data center.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-head"><h3>Chassasia — Project Deployment Engineer</h3></div>
-        <p class="job-meta">Full lifecycle: design, implement, support, maintain</p>
+        <p class="job-meta">Design → implement → support → maintain</p>
         <ul>
-          <li>Delivered multi-tier infrastructure with clear build standards and post-go-live support.</li>
-          <li>Exchange/AD migrations, email gateway &amp; archival, Symantec endpoint protection and backup.</li>
-          <li>VMware vSphere &amp; Hyper-V clustering, Red Hat Linux, SAN (3PAR/IBM/Hitachi), Cisco ASA &amp; FortiGate.</li>
-          <li>Data-center build-outs: racking, cabling, iSCSI/FC, Brocade SAN switches.</li>
+          <li>Full on-premises project lifecycle: VMware/Hyper-V clustering, Red Hat Linux, HPE/Cisco blades.</li>
+          <li>Storage/SAN (3PAR, IBM, Hitachi, Brocade); Cisco ASA &amp; FortiGate; racking and cable management.</li>
+          <li>Exchange/AD migrations, endpoint protection, backup; end-to-end infrastructure troubleshooting.</li>
         </ul>
       </div>
 
@@ -349,20 +399,20 @@
         <div class="job-head"><h3>Earlier Career (Malaysia)</h3></div>
         <div class="early">
           <p><strong>MCSB (Johor Bahru) — System Engineer:</strong> Enterprise support; Windows NT, Exchange, HP/IBM servers, networking.</p>
-          <p><strong>CSA Malaysia — Sun Solaris Engineer:</strong> Solaris hardware/OS support for Shell Sarawak (Miri).</p>
-          <p><strong>Portrade Malaysia — Software Developer:</strong> Visual Basic for Sabah Port Authority.</p>
-          <p><strong>Comserv Sarawak — System Engineer:</strong> Support for Sarawak government agencies; Windows &amp; networking.</p>
+          <p><strong>CSA Malaysia — Sun Solaris Engineer:</strong> Solaris support for Shell Sarawak (Miri).</p>
+          <p><strong>Portrade Malaysia — Software Developer:</strong> Visual Basic — Sabah Port Authority.</p>
+          <p><strong>Comserv Sarawak — System Engineer:</strong> Sarawak government agencies; Windows &amp; networking.</p>
         </div>
       </div>
     </section>
 
     <section>
-      <h2>Fit for DevOps Engineer Roles</h2>
-      <ul class="fit">
-        <li>Automation-first with Ansible across government estates</li>
-        <li>Cloud-native ready: CKA, CKS, Docker, AWS, Azure</li>
-        <li>Secure by default: hardening, patching, K8s security</li>
-        <li>Delivery ownership from design through ops handover</li>
+      <h2>Value for This Role</h2>
+      <ul class="value">
+        <li>On-premises / data-center native — Singapore government delivery</li>
+        <li>Kubernetes-certified (CKA + CKS) for cluster ops &amp; security</li>
+        <li>Ansible proven in production; ready for Terraform-style IaC</li>
+        <li>Security-first hardening culture matching RBAC / policy needs</li>
       </ul>
     </section>
   </article>
