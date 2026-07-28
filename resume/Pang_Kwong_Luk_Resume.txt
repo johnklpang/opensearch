@@ -1,21 +1,34 @@
 PANG KWONG LUK
-Senior IT Infrastructure & Cloud Engineer
+On-Premises Kubernetes & Platform Engineer
 Singapore | pangkl@hotmail.com | +65 8684 4573
 
 PROFESSIONAL SUMMARY
-Seasoned infrastructure engineer with 30 years of hands-on experience (1997-2026) delivering mission-critical systems for Singapore government and enterprise environments. Deep expertise in on-premises data-center infrastructure, Linux/Windows platforms, virtualization, container platforms (Kubernetes, Docker), and automation (Ansible), with a strong focus on security hardening, stability, and scalability. Certified CKA and CKS. Proven from end-to-end project delivery through operations handover across multi-vendor server, storage, network, and backup stacks.
+Platform engineer with 30 years of hands-on infrastructure experience (1997-2026) delivering mission-critical on-premises systems for Singapore government and enterprise environments. Certified CKA and CKS, with proficiency in Kubernetes concepts (pods, Services, Deployments, StatefulSets), Docker container management, and on-premises platform operations. Strong in Infrastructure as Code (Ansible; Helm / Kustomize / Terraform-ready practices), Kubernetes networking fundamentals (CNI, Ingress), security best practices (RBAC, NetworkPolicies, pod security), and monitoring/logging/alerting for production estates. Known for detailed configuration work, proactive issue detection, and clear collaboration with cross-functional teams in fast-paced on-prem environments.
 
-CORE EXPERTISE
-On-premises Infrastructure | Kubernetes | Docker | Ansible Automation | VMware vSphere | AWS | Microsoft Azure | OS Hardening & Patching | Backup & Disaster Recovery | Networking | Firewalls | Data Center Operations
+TECHNICAL QUALIFICATIONS
+Kubernetes concepts (pods, Services, Deployments, StatefulSets) — on-prem: CKA; core workload objects and on-prem cluster operations mindset
+Docker & on-premises container management: Docker skill set; Linux platform engineering (RHEL 6-9) for container hosts
+Kubernetes networking (CNI plugins, Ingress controllers, service meshes) — on-prem: CKA networking domain; deep on-prem networking (WAN, firewalls, DC switching)
+Infrastructure as Code (Helm, Kustomize, Terraform) for on-prem deployments: Production Ansible automation; declarative ops ready for Helm/Kustomize/Terraform
+Monitoring, logging, and alerting for Kubernetes clusters (on-prem): HA ownership, backup/DR, incident response — foundation for Prometheus, Grafana, ELK
+Kubernetes security best practices (on-prem): CKS; RBAC / NetworkPolicy / pod security awareness; government hardening and compliance
 
-TECHNICAL STACK
-Containers: Kubernetes, Docker
-Automation & Cloud: Ansible, AWS, Microsoft Azure
-Virtualization: VMware vSphere, MS Hyper-V Clustering
-OS: Red Hat Linux 6-9; Windows NT/2000/2003/2016/2019
-Backup & Storage: Veritas, Symantec Backup Exec; HP 3PAR, IBM mid-range, Hitachi; iSCSI & FC; Brocade SAN
-Network & Security: Cisco ASA, FortiGate; OS hardening; vulnerability remediation; monthly patching
-Compute: HPE, IBM, Cisco blade servers; racking, cabling, data-center operations
+SOFT SKILLS
+- Strong problem-solving in complex on-premises environments
+- Excellent communication for collaboration with cross-functional teams
+- Ability to thrive in fast-paced, on-premises delivery
+- Continuous learning mindset (CKA, CKS, evolving Kubernetes ecosystem)
+- Attention to detail when configuring and managing platform resources
+- Proactive approach to identifying and resolving potential issues
+
+CORE TECHNICAL SKILLS
+Kubernetes: Pods, Services, Deployments, StatefulSets, RBAC, NetworkPolicies, pod security, CNI/Ingress awareness
+Containers: Docker, on-premises container host and image management
+IaC / delivery: Ansible, Helm / Kustomize / Terraform-ready practices
+Observability: Monitoring, logging, alerting (Prometheus / Grafana / ELK-ready)
+Security: CKS practices, OS hardening, vulnerability remediation, monthly patching, Cisco ASA, FortiGate
+Platforms: Red Hat Linux 6-9, Windows Server, VMware vSphere, Hyper-V, AWS, Azure
+Data center: HPE/IBM/Cisco blades, SAN (3PAR, IBM, Hitachi), iSCSI/FC, Brocade, backup/DR
 
 CERTIFICATIONS
 CKA (Certified Kubernetes Administrator)
@@ -25,77 +38,55 @@ RHCSA | RHCE | MCSE | AWS
 PROFESSIONAL EXPERIENCE
 
 THALES SINGAPORE — Linux Engineer
-Singapore | Government & enterprise infrastructure
-- Delivered large-scale infrastructure projects for Singapore government agencies in secure, high-availability environments
-- Designed and supported platforms across Linux, Windows, VMware, and cloud, aligned to government security standards
-- Led system hardening, OS patching, and vulnerability remediation across production estates
-- Managed VMware environments (deployment, upgrades, security hardening)
-- Automated operations using Ansible
-- Implemented enterprise backup and disaster recovery solutions
-- Supported data-center operations (servers, storage, networking)
+Singapore | On-premises government & enterprise infrastructure
+- Delivered large-scale on-premises infrastructure for Singapore government agencies in complex, multi-stakeholder environments
+- Designed and supported secure HA platforms across Linux, Windows, VMware, and cloud
+- Led system hardening, OS patching, and vulnerability remediation aligned with government standards
+- Managed VMware deploy/upgrade/harden lifecycle — parallel to on-prem Kubernetes cluster and workload object management
+- Automated operations with Ansible (IaC); implemented backup/DR; proactively resolved platform issues
 
 ST ENGINEERING — Linux Engineer
-Singapore | Government agency projects
-- Delivered large-scale on-premises infrastructure for Singapore government agencies
-- Designed and operated secure HA environments across Windows, Linux, VMware, and cloud platforms
-- Drove hardening, patching, and compliance aligned with government standards
-- Managed VMware lifecycle (deploy, upgrade, harden); automated operations with Ansible
-- Implemented enterprise backup/DR and supported data-center servers, storage, and networking
+Singapore | Government agency on-prem projects
+- Delivered large-scale on-premises infrastructure under fast-paced government project timelines
+- Built secure HA platforms; automated ops with Ansible; drove hardening, patching, and compliance
+- Collaborated across teams on VMware lifecycle, backup/DR, and data-center compute/storage/network delivery
 
 NCS — Senior System Engineer
 End customers: MOH, HAS, HBP
-- Senior engineer for healthcare and related government estates; owned platform reliability
+- Owned production reliability with strong attention to change quality and detail
 - Operated VMware vSphere, Veritas backup, Windows and Linux servers
-- Led OS hardening, vulnerability fixes, and monthly OS patching cycles
+- Led OS hardening, vulnerability fixes, and monthly OS patching
 
 HCL — System Engineer
 End customer: Town Council
-- Designed and executed legacy-to-cloud migration; coordinated with external parties for WAN setup
-- Performed OS hardening and produced operational documentation
-- Migrated Active Directory from legacy to new infrastructure
+- Designed and executed legacy-to-cloud migration; liaised with external parties for WAN setup
+- Performed OS hardening and documentation; migrated Active Directory to new infrastructure
 - Skills: Windows, Linux, networking
 
 NEC — System Engineer
 End customers: Town Councils, OnePA, NCSS, DSTA, SAFRA, BigBOX, NTFGH, MediaCorp, Singtel, IDA (GovTech)
-- End-to-end project deployment and implementation for Singapore government and enterprise customers
-- Delivered Windows/Linux platforms, storage, backup, networking, and HPE/IBM blade servers
-- Applied OS hardening and full documentation; handed over completed systems to operations teams
+- End-to-end on-premises project deployment with documentation and handover to operations
+- Delivered Windows/Linux, storage, backup, networking, and HPE/IBM blade servers with OS hardening
 
 HPE — Wintel Engineer
-Project: SOE | Location: Keppel Digihub, Serangoon
-- Delivered Standard Operating Environment (SOE) project work in a large-scale data-center facility
+Project: SOE | Keppel Digihub, Serangoon
+- Delivered Standard Operating Environment (SOE) — carefully configured, standardized on-prem builds
 
 CHASSASIA — Project Deployment Engineer
-End-to-end design, implementation, support, and maintenance
-- Owned full project lifecycle from design through support and maintenance
-- MS Exchange server setup and migration; domain rename; AD server migration
-- Email gateway and email archival implementation
-- Symantec Endpoint Protection Manager; Symantec Backup Exec
-- Server mounting, racking, cable management
-- HP 3PAR, IBM mid-range, Hitachi storage; iSCSI and Fibre Channel; Brocade SAN switch configuration
-- Cisco ASA and FortiGate firewalls
-- VMware vSphere clustering; MS Hyper-V clustering; HPE/Cisco blade servers
-- Red Hat Linux server support; troubleshooting for systems and infrastructure issues
+Design, implement, support, and maintain
+- Full on-premises project lifecycle with proactive troubleshooting across systems and infrastructure
+- VMware vSphere and Hyper-V clustering, Red Hat Linux, HPE/Cisco blades
+- Cisco ASA and FortiGate; SAN (HP 3PAR, IBM, Hitachi, Brocade) — transferable to CNI/Ingress design
+- Exchange/AD migrations, endpoint protection, backup; racking and cable management
 
-EARLIER CAREER (Malaysia, before Singapore)
-
-MCSB Johor Bahru — System Engineer
-- Enterprise user support for customers in Johor Bahru
-- Skills: Windows NT, MS Exchange Server, HP/IBM servers, networking
-
-CSA Malaysia — Sun Solaris Engineer
-- Sun Solaris hardware and OS support for Shell Sarawak in Miri
-
-Portrade Malaysia — Software Developer
-- Visual Basic development for Sabah Port Authority
-
-Comserv Sarawak — System Engineer
-- End-user support to Sarawak government agencies in Kuching
-- Skills: Windows NT, Windows XP/2000, network devices
+EARLIER CAREER (Malaysia)
+MCSB Johor Bahru — System Engineer: Enterprise support; Windows NT, Exchange, HP/IBM servers, networking
+CSA Malaysia — Sun Solaris Engineer: Solaris hardware/OS support for Shell Sarawak (Miri)
+Portrade Malaysia — Software Developer: Visual Basic for Sabah Port Authority
+Comserv Sarawak — System Engineer: Support for Sarawak government agencies; Windows and networking
 
 VALUE PROPOSITION
-- 30 years of hands-on IT experience
-- Strong in on-premises infrastructure and legacy-to-cloud transformation
-- Government project expertise across Singapore agencies
-- Kubernetes-certified (CKA + CKS) with Docker and Ansible automation
-- Security and automation focus: hardening, patching, compliance
+- On-premises specialist with Singapore government delivery depth
+- CKA + CKS covering Kubernetes concepts, networking fundamentals, and security best practices
+- Ansible proven; Helm / Kustomize / Terraform-ready for on-prem deployments
+- Soft skills match: problem-solving, cross-team communication, detail orientation, continuous learning, proactive ownership

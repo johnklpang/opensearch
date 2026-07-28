@@ -1,6 +1,6 @@
-# Resume — Pang Kwong Luk
+# Resume — Pang Kwong Luk (On-Prem Kubernetes Role)
 
-Senior IT Infrastructure & Cloud Engineer resume, tailored for **on-premises Kubernetes / platform** roles.
+Tailored for the current on-premises Kubernetes platform job — **responsibilities + technical/soft qualifications**.
 
 ## Contact
 
@@ -10,14 +10,12 @@ Senior IT Infrastructure & Cloud Engineer resume, tailored for **on-premises Kub
 
 | File | Use |
 |------|-----|
-| [Pang_Kwong_Luk_Resume.html](./Pang_Kwong_Luk_Resume.html) | Open in browser → **Print / Save as PDF** |
+| [Pang_Kwong_Luk_Resume.html](./Pang_Kwong_Luk_Resume.html) | Browser → **Print / Save as PDF** |
 | [Pang_Kwong_Luk_Resume.md](./Pang_Kwong_Luk_Resume.md) | Editable Markdown |
-| [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text for job portals |
+| [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text |
 
-## Highlights for this role
+## Qualifications covered
 
-- **CKA + CKS** certifications
-- Kubernetes, Docker, Ansible
-- Decades of on-premises / data-center delivery for Singapore government agencies
-- Security hardening, patching, vulnerability management
-- End-to-end project delivery through operations handover
+**Technical:** pods/Services/Deployments/StatefulSets · Docker · CNI/Ingress/service mesh · Helm/Kustomize/Terraform · monitoring/logging/alerting · K8s security  
+
+**Soft:** problem-solving · cross-team communication · fast-paced on-prem · continuous learning · attention to detail · proactive issue resolution  
