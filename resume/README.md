@@ -1,6 +1,6 @@
-# Resume — Pang Kwong Luk
+# Resume — Pang Kwong Luk (DevOps Engineer)
 
-Senior IT Infrastructure & Cloud Engineer resume, tailored for **on-premises Kubernetes / platform** roles.
+DevOps / Infrastructure Automation Engineer resume for Singapore roles.
 
 ## Contact
 
@@ -14,10 +14,11 @@ Senior IT Infrastructure & Cloud Engineer resume, tailored for **on-premises Kub
 | [Pang_Kwong_Luk_Resume.md](./Pang_Kwong_Luk_Resume.md) | Editable Markdown |
 | [Pang_Kwong_Luk_Resume.txt](./Pang_Kwong_Luk_Resume.txt) | ATS / plain-text for job portals |
 
-## Highlights for this role
+## Positioning
 
-- **CKA + CKS** certifications
-- Kubernetes, Docker, Ansible
-- Decades of on-premises / data-center delivery for Singapore government agencies
-- Security hardening, patching, vulnerability management
-- End-to-end project delivery through operations handover
+Reframed for **DevOps Engineer** hiring managers:
+
+- Title: DevOps / Infrastructure Automation Engineer  
+- Lead skills: Kubernetes (CKA/CKS), Docker, Ansible, AWS, Azure, DevSecOps  
+- Experience bullets emphasize automation, delivery ownership, cloud migration, SOE, and secure ops  
+- Honest framing — no invented CI tools; Ansible + standardized delivery + K8s/cloud certifications front and center  
